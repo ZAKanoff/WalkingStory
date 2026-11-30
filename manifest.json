@@ -24,12 +24,6 @@
       "purpose": "any"
     },
     {
-      "src": "/images/icons/launchericon-128x128.png",
-      "sizes": "128x128",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
       "src": "/images/icons/launchericon-144x144.png",
       "sizes": "144x144",
       "type": "image/png",
