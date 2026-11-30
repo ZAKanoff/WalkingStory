@@ -901,16 +901,7 @@ document.addEventListener('DOMContentLoaded', function () {
   window.addEventListener('load', buildFurtherReading);
 
   /* ---------- Analytics (skipped when Do Not Track is on) ---------- */
-  if (navigator.doNotTrack !== '1') {
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-0M8KR45LDB');
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-0M8KR45LDB';
-    document.head.appendChild(s);
-  }
+
 });
 </script>
 </body>

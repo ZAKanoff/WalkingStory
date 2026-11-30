@@ -32,19 +32,7 @@
 <meta name="apple-mobile-web-app-title" content="MN Then">
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="https://www.mnthen.com/images/logo.webp">
-<!-- Analytics — loaded async in head so pageview fires on first paint -->
-<script>
-  if (navigator.doNotTrack !== '1') {
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-0M8KR45LDB');
-    var _gas = document.createElement('script');
-    _gas.async = true;
-    _gas.src = 'https://www.googletagmanager.com/gtag/js?id=G-0M8KR45LDB';
-    document.head.appendChild(_gas);
-  }
-</script>
+
 <!-- JS-availability flag: reveal animations only hide content when JS is
      confirmed running, so the page is fully readable if scripts fail. -->
 <script>document.documentElement.classList.add('js');</script>
