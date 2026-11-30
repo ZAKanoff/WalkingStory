@@ -10,7 +10,7 @@
 [![Location: Stays On Device](https://img.shields.io/badge/Location-Stays_On_Device-brightgreen.svg)](#privacy)
 [![PWA Ready](https://img.shields.io/badge/Status-PWA_Ready-9cf.svg)](#installable-web-app)
 
-[Website](https://www.walkingstory.pages.dev) · [Open the Map](/mnthen_welcome.html) · [History Trivia](/trivia.html) · [Sponsor](https://www.walkingstory.pages.dev/sponsors.html) · [Support](https://buymeacoffee.com/minnesotathen)
+[Website](https://walkingstory.pages.dev) · [Open the Map](/mnthen_welcome.html) · [History Trivia](/trivia.html) · [Sponsor](https://walkingstory.pages.dev/sponsors.html) · [Support](https://buymeacoffee.com/minnesotathen)
 
 </div>
 
@@ -31,8 +31,8 @@ Minnesota Then is a public history and publishing project. Its centerpiece is a 
 | **[Interactive Map](/mnthen_welcome.html)** | A free, location-based museum. No account needed. |
 | **[History Trivia](/trivia.html)** | A free Minnesota history game with guest play and an optional leaderboard account |
 | **[Articles](/blog.html)** and **[Newsletter](https://mnthen.substack.com)** | Researched stories about Minnesota people, places, and events |
-| **[Books](https://www.walkingstory.pages.dev/slo-is-pro.html)** | Publications from Minnesota Then Press, including *Slo Is Pro* |
-| **[Sponsorship](https://www.walkingstory.pages.dev/sponsors.html)** | Clearly labeled opportunities that help fund the work |
+| **[Books](https://walkingstory.pages.dev/slo-is-pro.html)** | Publications from Minnesota Then Press, including *Slo Is Pro* |
+| **[Sponsorship](https://walkingstory.pages.dev/sponsors.html)** | Clearly labeled opportunities that help fund the work |
 
 ---
 
@@ -176,7 +176,7 @@ The [trivia game](/trivia.html) is a single page backed by Firebase Authenticati
 | **Analytics** | Many pages use Google Analytics, which is not loaded when your browser sends a Do Not Track signal. |
 | **Sponsors** | No ad networks, no sale of personal information, and no information about individual visitors or players given to sponsors. |
 
-This is a summary. Read the full [Privacy Policy and Terms of Service](https://www.walkingstory.pages.dev/privacy_terms.html).
+This is a summary. Read the full [Privacy Policy and Terms of Service](https://walkingstory.pages.dev/privacy_terms.html).
 
 ---
 
@@ -227,7 +227,7 @@ MNThen/
 
 ## Supporting the Project
 
-- **Sponsor:** Back a location, story, community project, trivia break, or a full year of the work on the [sponsors page](https://www.walkingstory.pages.dev/sponsors.html). Sponsors do not control research, conclusions, or wording.
+- **Sponsor:** Back a location, story, community project, trivia break, or a full year of the work on the [sponsors page](https://walkingstory.pages.dev/sponsors.html). Sponsors do not control research, conclusions, or wording.
 - **Contribute:** Make a one-time or recurring gift through [Buy Me a Coffee](https://buymeacoffee.com/minnesotathen).
 - **Follow:** Subscribe to the [newsletter](https://mnthen.substack.com).
 - **Correct us:** Found a historical error or a bug? Open an issue or send an email.

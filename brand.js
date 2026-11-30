@@ -10,12 +10,12 @@ window.BRAND = {
   lang: "en-US",
 
   /* ---- URLs & contact ---- */
-  siteUrl: "https://www.walkingstory.pages.dev", // no trailing slash
+  siteUrl: "https://walkingstory.pages.dev", // no trailing slash
   feedbackEmail: "mattreicher@protonmail.com",
   twitter: "@MinnesotaThen",
 
   /* ---- Social share image (absolute URL) ---- */
-  ogImage: "https://www.walkingstory.pages.dev/images/index/index_1.jpg",
+  ogImage: "https://walkingstory.pages.dev/images/index/index_1.jpg",
   ogImageAlt:
     "A view of the historic retail along West Seventh Street, near what is now the Xcel Energy Center, taken by photographer Jerry Mathiason in 1978",
 

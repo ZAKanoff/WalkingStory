@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Minnesota Then — History Trivia">
 <meta property="og:description" content="Three rounds. Fifteen questions. How well do you know Minnesota?">
-<meta property="og:image" content="https://www.walkingstory.pages.dev/images/index/social-preview.jpg">
+<meta property="og:image" content="https://walkingstory.pages.dev/images/index/social-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="https://walkingstory.pages.dev/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -894,8 +894,8 @@ const SETTINGS={rounds:3,questionsPerRound:5,secondsPerQuestion:30,startingPoint
 const TOTAL_QUESTIONS=SETTINGS.rounds*SETTINGS.questionsPerRound;
 const SEEN_KEY='mnthenTriviaSeen';
 const PAID_ADS=[]; 
-const SPONSOR_SLOT={label:'Premium Sponsor Space',title:'Your Brand Here',copy:'A premium placement for Minnesota history fans. Reach an engaged, local audience.',cta:'Explore Sponsorships',url:'https://www.walkingstory.pages.dev/sponsors.html'};
-const HOUSE_ADS=[{label:'From Minnesota Then',title:'History where it happened',copy:'Explore Minnesota stories and historic places in the free interactive map.',cta:'Explore the map',url:'https://www.walkingstory.pages.dev/mnthen_welcome.html'},{label:'From Minnesota Then Press',title:'Stories worth keeping',copy:'Discover books and independent public history from Minnesota Then.',cta:'Browse Minnesota Then',url:'https://www.walkingstory.pages.dev/'}];
+const SPONSOR_SLOT={label:'Premium Sponsor Space',title:'Your Brand Here',copy:'A premium placement for Minnesota history fans. Reach an engaged, local audience.',cta:'Explore Sponsorships',url:'https://walkingstory.pages.dev/sponsors.html'};
+const HOUSE_ADS=[{label:'From Minnesota Then',title:'History where it happened',copy:'Explore Minnesota stories and historic places in the free interactive map.',cta:'Explore the map',url:'https://walkingstory.pages.dev/mnthen_welcome.html'},{label:'From Minnesota Then Press',title:'Stories worth keeping',copy:'Discover books and independent public history from Minnesota Then.',cta:'Browse Minnesota Then',url:'https://walkingstory.pages.dev/'}];
 
 let auth=null,db=null,currentUser=null,questionPool=[],game=null,timer=null,remaining=0,nextEliminationAt=0,selected=false,accountReady=false,adCountdownTimer=null,currentDisplayOptions=[],deadline=0,revealTimer=null;
 const $=id=>document.getElementById(id);

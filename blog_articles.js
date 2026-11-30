@@ -5,7 +5,7 @@ const blogArticles = [
   "icon": "fa-box",
   "author": "Matt Reicher",
   "date": "August 12, 2026",
-  "image": "https://www.walkingstory.pages.dev/images/exhibit/scorcher.jpg",
+  "image": "https://walkingstory.pages.dev/images/exhibit/scorcher.jpg",
   "url": "https://walkingstory.pages.dev/blog/thing/st_paul_scorcher.html",
   "keywords": ["bicycle scorchers", "st. paul", "wheelmen", "safety bicycle", "1890s", "bicycle craze", "bike paths", "bicycle squads", "ramsey street", "hill neighborhood", "st. paul daily globe", "thing", "all"]
 },
@@ -15,8 +15,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "July 7, 2026",
-  "image": "https://www.walkingstory.pages.dev/images/exhibit/lex_park.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/place/lexington_park.html",
+  "image": "https://walkingstory.pages.dev/images/exhibit/lex_park.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/lexington_park.html",
   "keywords": ["lexington park", "st. paul saints", "charles comiskey", "george lennon", "western league", "american association", "midway stadium", "sunday baseball", "minneapolis millers", "red owl grocery", "place", "all"]
 },
   {
@@ -25,8 +25,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "April 4, 2026",
-  "image": "https://www.walkingstory.pages.dev/images/exhibit/harriet.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/place/harriet.html",
+  "image": "https://walkingstory.pages.dev/images/exhibit/harriet.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/harriet.html",
   "keywords": ["harriet island", "wakan wita", "justus ohage", "dakota sacred sites", "st. paul parks", "wigington pavilion", "mississippi river", "sacred island", "devils island", "harriet bishop", "clarence wigington", "ohage great lawn", "riverfront redevelopment", "fort snelling", "treaty of 1837", "place", "all"]
 },
   {
@@ -35,8 +35,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "March 29, 2026",
-  "image": "https://www.walkingstory.pages.dev/images/exhibit/w8.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/event/willmar8.html",
+  "image": "https://walkingstory.pages.dev/images/exhibit/w8.jpg",
+  "url": "https://walkingstory.pages.dev/blog/event/willmar8.html",
   "keywords": ["willmar 8", "bank strike", "1977", "equal pay", "comparable worth", "women's rights", "minnesota labor history", "citizens national bank", "leo pirsch", "event", "all"]
 },
 {
@@ -45,8 +45,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "January 20, 2026",
-  "image": "https://www.walkingstory.pages.dev/images/selby_line.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/place/selby_line.html",
+  "image": "https://walkingstory.pages.dev/images/selby_line.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/selby_line.html",
   "keywords": ["selby avenue streetcar", "selby-lake line", "cathedral hill tunnel", "twin city rapid transit", "tcrt", "st. paul streetcars", "selby avenue history", "streetcar tunnel", "merriam park", "crocus hill", "place", "all"]
 },
   {
@@ -55,8 +55,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "January 2, 2026",
-  "image": "https://www.walkingstory.pages.dev/images/faust.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/place/triangle.html",
+  "image": "https://walkingstory.pages.dev/images/faust.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/triangle.html",
   "keywords": ["faust theatre", "belmont club", "the flick", "vice triangle", "st. paul buyout", "george latimer", "frogtown", "thomas-dale", "university avenue", "rondo library", "deja vu", "place", "all"]
 },
   {
@@ -65,8 +65,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "December 26, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/sackett.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/event/sackett.html",
+  "image": "https://walkingstory.pages.dev/images/sackett.jpg",
+  "url": "https://walkingstory.pages.dev/blog/event/sackett.html",
   "keywords": ["james sackett", "st. paul police", "officer down", "1970 ambush", "cold case", "ronald reed", "larry clark", "connie trimble", "black panther", "hague avenue", "event", "all"]
 },
   /*
@@ -76,8 +76,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "December 21, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/secondcap1.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/place/secondcap.html",
+  "image": "https://walkingstory.pages.dev/images/secondcap1.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/secondcap.html",
   "keywords": ["Minnesota second state capitol", "Leroy S. Buffington", "St. Paul history", "Minnesota government", "Works Progress Administration", "Fitzgerald Park", "place", "all"]
 },
 */
@@ -87,8 +87,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "December 20, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/blog/johns_bar.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/event/johnsbar.html",
+  "image": "https://walkingstory.pages.dev/images/blog/johns_bar.jpg",
+  "url": "https://walkingstory.pages.dev/blog/event/johnsbar.html",
   "keywords": ["john's bar", "funhouse scandal", "mann act", "gawron brothers", "northeast minneapolis", "prostitution scandal", "tony jaros", "river garden", "1950s", "event", "all"]
 },
   {
@@ -97,8 +97,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "December 19, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/blog/hogan.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/people/hogan.html",
+  "image": "https://walkingstory.pages.dev/images/blog/hogan.jpg",
+  "url": "https://walkingstory.pages.dev/blog/people/hogan.html",
   "keywords": ["dapper dan hogan", "st paul", "o'connor layover agreement", "green lantern saloon", "harry dutch sawyer", "minnesota crime", "gangsters", "car bombing", "people", "all"]
 },
   {
@@ -107,8 +107,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "December 14, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/firstcap.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/event/firstcap.html",
+  "image": "https://walkingstory.pages.dev/images/firstcap.jpg",
+  "url": "https://walkingstory.pages.dev/blog/event/firstcap.html",
   "keywords": ["capitol fire", "1881 fire", "saint paul history", "minnesota legislature", "william crooks", "charles gilman", "state capitol", "historical disasters", "event", "all"]
 },
   {
@@ -117,8 +117,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "December 14, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/schell.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/people/schell.html",
+  "image": "https://walkingstory.pages.dev/images/schell.jpg",
+  "url": "https://walkingstory.pages.dev/blog/people/schell.html",
   "keywords": ["august schell", "schell brewery", "new ulm", "german immigrants", "turner society", "dakota conflict", "brewing", "beer", "person", "all"]
 },
   {
@@ -127,8 +127,8 @@ const blogArticles = [
   "icon": "fa-box",
   "author": "Matt Reicher",
   "date": "December 13, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/mn13.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/thing/minn13.html",
+  "image": "https://walkingstory.pages.dev/images/mn13.jpg",
+  "url": "https://walkingstory.pages.dev/blog/thing/minn13.html",
   "keywords": ["minnesota 13", "moonshine", "stearns county", "prohibition", "bootlegging", "holdingford", "university of minnesota", "corn whiskey", "thing", "all"]
 },
   {
@@ -137,8 +137,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "December 12, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/rohland.jpg ",
-  "url": "https://www.walkingstory.pages.dev/blog/people/rohland.html ",
+  "image": "https://walkingstory.pages.dev/images/rohland.jpg ",
+  "url": "https://walkingstory.pages.dev/blog/people/rohland.html ",
   "keywords": ["babe rohland", "margaret rohland", "st paul", "personal narrative", "lawrence welk", "barker-karpis gang", "jfk visit minnesota", "henry ford", "history", "person", "all"]
 },
 {
@@ -147,8 +147,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "December 11, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/herrold.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/place/herrold.html",
+  "image": "https://walkingstory.pages.dev/images/herrold.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/herrold.html",
   "keywords": ["George Herrold", "Interstate 94", "Rondo neighborhood", "Northern Route", "redlining", "urban planning", "St. Paul history", "freeway construction", "Black history", "Federal-Aid Highway Act", "Minnesota transportation", "place", "all"]
 },
   {
@@ -157,8 +157,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "November 30, 2025",
-  "image": "https://www.walkingstory.pages.dev/images/liggett.jpg",
-  "url": "https://www.walkingstory.pages.dev/blog/event/liggett.html",
+  "image": "https://walkingstory.pages.dev/images/liggett.jpg",
+  "url": "https://walkingstory.pages.dev/blog/event/liggett.html",
   "keywords": ["Walter Liggett", "assassination", "journalist", "Minneapolis", "Floyd B. Olson", "Kid Cann", "organized crime", "1930s", "event", "all"]
 },
   {
@@ -168,7 +168,7 @@ const blogArticles = [
   "author": "Matt Reicher",
   "date": "November 29, 2025",
   "image": "https://walkingstory.pages.dev/images/rolette.webp",
-  "url": "https://www.walkingstory.pages.dev/blog/event/rolette.html",
+  "url": "https://walkingstory.pages.dev/blog/event/rolette.html",
   "keywords": ["Joe Rolette", "capital", "St. Paul", "St. Peter", "Minnesota Territory", "legislature", "event", "all"]
 },
   {
@@ -517,7 +517,7 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "September 1, 2023",
-    "image": "https://www.walkingstory.pages.dev/images/blog/lincoln_ct.jpg",
+    "image": "https://walkingstory.pages.dev/images/blog/lincoln_ct.jpg",
     "url": "https://walkingstory.pages.dev/blog/event/shootout_lincoln_ct.html",
     "keywords": ["saint paul", "st. paul", "gangster", "lincoln", "Lincoln", "Dillinger", "dillinger", "event", "all"]
   },
