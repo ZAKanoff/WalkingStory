@@ -175,8 +175,8 @@ const locations = [
 */
     {
         id: "1019",
-        lat: 40.264502, 
-        lng: -76.827438,
+        lat: 40.26458548106172, 
+        lng: -76.82652582946234,
         name: "St. Croix Boom Site (1856 - 1914)",
         title: "St. Croix Boom Site",
         image: "https://walkingstory.pages.dev/images/boom1.jpg",
@@ -232,8 +232,8 @@ const locations = [
 */
     {
         id: "1024",
-        lat: 44.45572863141056,
-        lng: -93.16030365602623,
+        lat: 40.26304164336581,
+        lng: -76.82886210301763,
         name: "Northfield Bank Raid (September 7, 1876)",
         title: "Northfield Bank Raid",
         image: "https://walkingstory.pages.dev/images/exhibit/northfield.jpg",
@@ -402,8 +402,8 @@ const locations = [
     },
 {
     "id": "1034",
-    "lat": 44.95492204149766, 
-    "lng": -93.14698233197274,
+    "lat": 35.11849382356082, 
+    "lng": -85.28912919867645,
     "name": "Lexington Park (1897 – 1956)",
     "title": "Lexington Park (1897 – 1956)",
     "image": "https://walkingstory.pages.dev/images/exhibit/lex_park.jpg",
