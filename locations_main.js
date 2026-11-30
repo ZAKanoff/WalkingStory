@@ -175,8 +175,8 @@ const locations = [
 */
     {
         id: "1019",
-        lat: 45.08428364556119, 
-        lng: -92.78677754635814,
+        lat: 40.264502, 
+        lng: -76.827438,
         name: "St. Croix Boom Site (1856 - 1914)",
         title: "St. Croix Boom Site",
         image: "https://walkingstory.pages.dev/images/boom1.jpg",
@@ -308,8 +308,8 @@ const locations = [
 */
     {
         id: "1029",
-        lat: 44.9621358458752,
-        lng: -93.07103242234,
+        lat: 35.118769406217815,
+        lng: -85.28721040215416,
         name: "William Hamm Jr. Kidnapping (June 15-19, 1933)",
         title: "William Hamm Jr. Kidnapping",
         image: "https://walkingstory.pages.dev/images/exhibit/hamm_kidnap.jpg",
