@@ -8,9 +8,9 @@
     <meta name="description" content="Free GPS-driven history across Minnesota. Walk past landmarks — virtual exhibits appear with archival photos and stories. No app, no signups, no ads.">
 
     <!-- Favicon & PWA -->
-    <link rel="icon" href="https://www.mnthen.com/images/mnthenfav.ico" sizes="48x48">
-    <link rel="icon" href="https://www.mnthen.com/images/icon-192.png" type="image/png" sizes="192x192">
-    <link rel="apple-touch-icon" href="https://www.mnthen.com/images/icon-192.png">
+    <link rel="icon" href="https://walkingstory.pages.dev/images/mnthenfav.ico" sizes="48x48">
+    <link rel="icon" href="https://walkingstory.pages.dev/images/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="https://walkingstory.pages.dev/images/icon-192.png">
     <link rel="manifest" href="/manifest.json">
 
     <!-- Theme color (address bar & splash screen) -->
@@ -28,10 +28,10 @@
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.mnthen.com/">
+    <meta property="og:url" content="https://www.walkingstory.pages.dev/">
     <meta property="og:title" content="Minnesota Then | Museum Without Walls">
     <meta property="og:description" content="Free GPS-driven history across Minnesota. Walk past landmarks — virtual exhibits appear with archival photos and stories. No app, no signups, no ads.">
-    <meta property="og:image" content="https://www.mnthen.com/images/index/index_1.jpg">
+    <meta property="og:image" content="https://www.walkingstory.pages.dev/images/index/index_1.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
@@ -45,11 +45,11 @@
     <meta name="twitter:creator" content="@MinnesotaThen">
     <meta name="twitter:title" content="Minnesota Then | Museum Without Walls">
     <meta name="twitter:description" content="Free GPS-driven history across Minnesota. Walk past landmarks — virtual exhibits appear with archival photos and stories. No app, no signups, no ads.">
-    <meta name="twitter:image" content="https://www.mnthen.com/images/index/index_1.jpg">
+    <meta name="twitter:image" content="https://www.walkingstory.pages.dev/images/index/index_1.jpg">
     <meta name="twitter:image:alt" content="A view of the historic retail along West Seventh Street, near what is now the Xcel Energy Center, taken by photographer Jerry Mathiason in 1978">
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.mnthen.com/">
+    <link rel="canonical" href="https://www.walkingstory.pages.dev/">
 
     <!-- Preconnect to origins used on this page -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,8 +57,8 @@
     <link rel="preconnect" href="https://tile.openstreetmap.org">
 
     <!-- DNS prefetch for additional likely origins -->
-    <link rel="dns-prefetch" href="//cdn.mnthen.com">
-    <link rel="dns-prefetch" href="//api.mnthen.com">
+    <link rel="dns-prefetch" href="//cdn.walkingstory.pages.dev">
+    <link rel="dns-prefetch" href="//api.walkingstory.pages.dev">
 
     <!-- Google Fonts — loads Inter (declared in CSS below) -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
@@ -67,7 +67,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           crossorigin="anonymous"
           integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH">
-    <link rel="stylesheet" href="https://www.mnthen.com/css/map-styles.css">
+    <link rel="stylesheet" href="https://walkingstory.pages.dev/css/map-styles.css">
 
     <!-- Map CSS — critical: the map IS the page -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
@@ -97,7 +97,7 @@
         {
           "@type": "WebApplication",
           "name": "Minnesota Then",
-          "url": "https://www.mnthen.com",
+          "url": "https://www.walkingstory.pages.dev",
           "description": "Free GPS-driven history across Minnesota. Walk past landmarks and virtual exhibits appear with archival photos and stories. No app, no signups, no ads.",
           "applicationCategory": ["ProductivityApplication", "EducationApplication"],
           "operatingSystem": "Web",
@@ -122,7 +122,7 @@
             "Offline map capabilities",
             "Historical content exploration"
           ],
-          "screenshot": "https://www.mnthen.com/images/index/index_1.jpg"
+          "screenshot": "https://www.walkingstory.pages.dev/images/index/index_1.jpg"
         },
         {
           "@type": "TouristDestination",
@@ -149,8 +149,8 @@
           "@id": "#organization",
           "@type": "Organization",
           "name": "Minnesota Then",
-          "url": "https://www.mnthen.com",
-          "logo": "https://www.mnthen.com/images/icon-192.png",
+          "url": "https://www.walkingstory.pages.dev",
+          "logo": "https://www.walkingstory.pages.dev/images/icon-192.png",
           "sameAs": [
             "https://twitter.com/MinnesotaThen"
           ],
@@ -2742,7 +2742,7 @@ function showLoadingMessage() {
 
     const logo = document.createElement('img');
     logo.className = 'loading-logo';
-    logo.src = 'https://mnthen.com/images/logo.webp';
+    logo.src = 'https://walkingstory.pages.dev/images/logo.webp';
     logo.alt = 'Minnesota Then Logo';
     // Hide broken-image icon if the logo fails to load.
     logo.addEventListener('error', () => { logo.style.display = 'none'; }, { once: true });
@@ -6962,8 +6962,8 @@ function initAudioPlayer() {
                 artist: document.getElementById('locationCreator')?.textContent || 'Historical Audio',
                 album:  'Minnesota Then Tour',
                 artwork: [
-                    { src: 'https://www.mnthen.com/images/icon-192.png', sizes: '192x192', type: 'image/png' },
-                    { src: 'https://www.mnthen.com/images/icon-512.png', sizes: '512x512', type: 'image/png' }
+                    { src: 'https://www.walkingstory.pages.dev/images/icon-192.png', sizes: '192x192', type: 'image/png' },
+                    { src: 'https://www.walkingstory.pages.dev/images/icon-512.png', sizes: '512x512', type: 'image/png' }
                 ]
             });
 
@@ -8722,7 +8722,7 @@ function returnToIndex() {
         if (document.referrer.includes('android-app://')) return true;
         return false;
     }
-    function closePWAApp() { window.location.href = "https://www.mnthen.com"; }
+    function closePWAApp() { window.location.href = "/"; }
 
     const isRunningAsPWA = isPWA();
     const modalTitle   = isRunningAsPWA ? "Close the app?"  : "Ready to leave?";

@@ -5,8 +5,8 @@ const blogArticles = [
   "icon": "fa-box",
   "author": "Matt Reicher",
   "date": "August 12, 2026",
-  "image": "https://www.mnthen.com/images/exhibit/scorcher.jpg",
-  "url": "https://mnthen.com/blog/thing/st_paul_scorcher.html",
+  "image": "https://www.walkingstory.pages.dev/images/exhibit/scorcher.jpg",
+  "url": "https://walkingstory.pages.dev/blog/thing/st_paul_scorcher.html",
   "keywords": ["bicycle scorchers", "st. paul", "wheelmen", "safety bicycle", "1890s", "bicycle craze", "bike paths", "bicycle squads", "ramsey street", "hill neighborhood", "st. paul daily globe", "thing", "all"]
 },
   {
@@ -15,8 +15,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "July 7, 2026",
-  "image": "https://www.mnthen.com/images/exhibit/lex_park.jpg",
-  "url": "https://www.mnthen.com/blog/place/lexington_park.html",
+  "image": "https://www.walkingstory.pages.dev/images/exhibit/lex_park.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/place/lexington_park.html",
   "keywords": ["lexington park", "st. paul saints", "charles comiskey", "george lennon", "western league", "american association", "midway stadium", "sunday baseball", "minneapolis millers", "red owl grocery", "place", "all"]
 },
   {
@@ -25,8 +25,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "April 4, 2026",
-  "image": "https://www.mnthen.com/images/exhibit/harriet.jpg",
-  "url": "https://www.mnthen.com/blog/place/harriet.html",
+  "image": "https://www.walkingstory.pages.dev/images/exhibit/harriet.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/place/harriet.html",
   "keywords": ["harriet island", "wakan wita", "justus ohage", "dakota sacred sites", "st. paul parks", "wigington pavilion", "mississippi river", "sacred island", "devils island", "harriet bishop", "clarence wigington", "ohage great lawn", "riverfront redevelopment", "fort snelling", "treaty of 1837", "place", "all"]
 },
   {
@@ -35,8 +35,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "March 29, 2026",
-  "image": "https://www.mnthen.com/images/exhibit/w8.jpg",
-  "url": "https://www.mnthen.com/blog/event/willmar8.html",
+  "image": "https://www.walkingstory.pages.dev/images/exhibit/w8.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/event/willmar8.html",
   "keywords": ["willmar 8", "bank strike", "1977", "equal pay", "comparable worth", "women's rights", "minnesota labor history", "citizens national bank", "leo pirsch", "event", "all"]
 },
 {
@@ -45,8 +45,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "January 20, 2026",
-  "image": "https://www.mnthen.com/images/selby_line.jpg",
-  "url": "https://www.mnthen.com/blog/place/selby_line.html",
+  "image": "https://www.walkingstory.pages.dev/images/selby_line.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/place/selby_line.html",
   "keywords": ["selby avenue streetcar", "selby-lake line", "cathedral hill tunnel", "twin city rapid transit", "tcrt", "st. paul streetcars", "selby avenue history", "streetcar tunnel", "merriam park", "crocus hill", "place", "all"]
 },
   {
@@ -55,8 +55,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "January 2, 2026",
-  "image": "https://www.mnthen.com/images/faust.jpg",
-  "url": "https://www.mnthen.com/blog/place/triangle.html",
+  "image": "https://www.walkingstory.pages.dev/images/faust.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/place/triangle.html",
   "keywords": ["faust theatre", "belmont club", "the flick", "vice triangle", "st. paul buyout", "george latimer", "frogtown", "thomas-dale", "university avenue", "rondo library", "deja vu", "place", "all"]
 },
   {
@@ -65,8 +65,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "December 26, 2025",
-  "image": "https://www.mnthen.com/images/sackett.jpg",
-  "url": "https://www.mnthen.com/blog/event/sackett.html",
+  "image": "https://www.walkingstory.pages.dev/images/sackett.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/event/sackett.html",
   "keywords": ["james sackett", "st. paul police", "officer down", "1970 ambush", "cold case", "ronald reed", "larry clark", "connie trimble", "black panther", "hague avenue", "event", "all"]
 },
   /*
@@ -76,8 +76,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "December 21, 2025",
-  "image": "https://www.mnthen.com/images/secondcap1.jpg",
-  "url": "https://www.mnthen.com/blog/place/secondcap.html",
+  "image": "https://www.walkingstory.pages.dev/images/secondcap1.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/place/secondcap.html",
   "keywords": ["Minnesota second state capitol", "Leroy S. Buffington", "St. Paul history", "Minnesota government", "Works Progress Administration", "Fitzgerald Park", "place", "all"]
 },
 */
@@ -87,8 +87,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "December 20, 2025",
-  "image": "https://www.mnthen.com/images/blog/johns_bar.jpg",
-  "url": "https://www.mnthen.com/blog/event/johnsbar.html",
+  "image": "https://www.walkingstory.pages.dev/images/blog/johns_bar.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/event/johnsbar.html",
   "keywords": ["john's bar", "funhouse scandal", "mann act", "gawron brothers", "northeast minneapolis", "prostitution scandal", "tony jaros", "river garden", "1950s", "event", "all"]
 },
   {
@@ -97,8 +97,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "December 19, 2025",
-  "image": "https://www.mnthen.com/images/blog/hogan.jpg",
-  "url": "https://www.mnthen.com/blog/people/hogan.html",
+  "image": "https://www.walkingstory.pages.dev/images/blog/hogan.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/people/hogan.html",
   "keywords": ["dapper dan hogan", "st paul", "o'connor layover agreement", "green lantern saloon", "harry dutch sawyer", "minnesota crime", "gangsters", "car bombing", "people", "all"]
 },
   {
@@ -107,8 +107,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "December 14, 2025",
-  "image": "https://www.mnthen.com/images/firstcap.jpg",
-  "url": "https://www.mnthen.com/blog/event/firstcap.html",
+  "image": "https://www.walkingstory.pages.dev/images/firstcap.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/event/firstcap.html",
   "keywords": ["capitol fire", "1881 fire", "saint paul history", "minnesota legislature", "william crooks", "charles gilman", "state capitol", "historical disasters", "event", "all"]
 },
   {
@@ -117,8 +117,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "December 14, 2025",
-  "image": "https://www.mnthen.com/images/schell.jpg",
-  "url": "https://www.mnthen.com/blog/people/schell.html",
+  "image": "https://www.walkingstory.pages.dev/images/schell.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/people/schell.html",
   "keywords": ["august schell", "schell brewery", "new ulm", "german immigrants", "turner society", "dakota conflict", "brewing", "beer", "person", "all"]
 },
   {
@@ -127,8 +127,8 @@ const blogArticles = [
   "icon": "fa-box",
   "author": "Matt Reicher",
   "date": "December 13, 2025",
-  "image": "https://www.mnthen.com/images/mn13.jpg",
-  "url": "https://www.mnthen.com/blog/thing/minn13.html",
+  "image": "https://www.walkingstory.pages.dev/images/mn13.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/thing/minn13.html",
   "keywords": ["minnesota 13", "moonshine", "stearns county", "prohibition", "bootlegging", "holdingford", "university of minnesota", "corn whiskey", "thing", "all"]
 },
   {
@@ -137,8 +137,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "December 12, 2025",
-  "image": "https://www.mnthen.com/images/rohland.jpg ",
-  "url": "https://www.mnthen.com/blog/people/rohland.html ",
+  "image": "https://www.walkingstory.pages.dev/images/rohland.jpg ",
+  "url": "https://www.walkingstory.pages.dev/blog/people/rohland.html ",
   "keywords": ["babe rohland", "margaret rohland", "st paul", "personal narrative", "lawrence welk", "barker-karpis gang", "jfk visit minnesota", "henry ford", "history", "person", "all"]
 },
 {
@@ -147,8 +147,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "December 11, 2025",
-  "image": "https://www.mnthen.com/images/herrold.jpg",
-  "url": "https://www.mnthen.com/blog/place/herrold.html",
+  "image": "https://www.walkingstory.pages.dev/images/herrold.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/place/herrold.html",
   "keywords": ["George Herrold", "Interstate 94", "Rondo neighborhood", "Northern Route", "redlining", "urban planning", "St. Paul history", "freeway construction", "Black history", "Federal-Aid Highway Act", "Minnesota transportation", "place", "all"]
 },
   {
@@ -157,8 +157,8 @@ const blogArticles = [
   "icon": "fa-calendar",
   "author": "Matt Reicher",
   "date": "November 30, 2025",
-  "image": "https://www.mnthen.com/images/liggett.jpg",
-  "url": "https://www.mnthen.com/blog/event/liggett.html",
+  "image": "https://www.walkingstory.pages.dev/images/liggett.jpg",
+  "url": "https://www.walkingstory.pages.dev/blog/event/liggett.html",
   "keywords": ["Walter Liggett", "assassination", "journalist", "Minneapolis", "Floyd B. Olson", "Kid Cann", "organized crime", "1930s", "event", "all"]
 },
   {
@@ -167,8 +167,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "November 29, 2025",
-  "image": "https://mnthen.com/images/rolette.webp",
-  "url": "https://www.mnthen.com/blog/event/rolette.html",
+  "image": "https://walkingstory.pages.dev/images/rolette.webp",
+  "url": "https://www.walkingstory.pages.dev/blog/event/rolette.html",
   "keywords": ["Joe Rolette", "capital", "St. Paul", "St. Peter", "Minnesota Territory", "legislature", "event", "all"]
 },
   {
@@ -177,8 +177,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "November 26, 2025",
-    "image": "https://mnthen.com/images/mjohnson.jpg?v=2",
-    "url": "https://mnthen.com/blog/people/mjohnson.html",
+    "image": "https://walkingstory.pages.dev/images/mjohnson.jpg?v=2",
+    "url": "https://walkingstory.pages.dev/blog/people/mjohnson.html",
     "keywords": ["marjorie johnson", "blue ribbon baker", "minnesota state fair", "baking", "robinsdale", "home economics", "rosie o'donnell", "jay leno", "history", "person", "all"]
   },
 {
@@ -187,8 +187,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "November 3, 2025",
-  "image": "https://mnthen.com/images/exhibit/cassius.jpg",
-  "url": "https://mnthen.com/blog/people/cassius.html",
+  "image": "https://walkingstory.pages.dev/images/exhibit/cassius.jpg",
+  "url": "https://walkingstory.pages.dev/blog/people/cassius.html",
   "keywords": ["cassius", "anthony cassius", "minneapolis", "civil rights", "labor", "black business", "dreamland cafe", "liquor license", "history", "person", "all"]
 },
     {
@@ -197,8 +197,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "November 3, 2025",
-  "image": "https://mnthen.com/images/exhibit/parrant.jpg",
-  "url": "https://mnthen.com/blog/people/pigseye_parrant.html",
+  "image": "https://walkingstory.pages.dev/images/exhibit/parrant.jpg",
+  "url": "https://walkingstory.pages.dev/blog/people/pigseye_parrant.html",
   "keywords": ["pig's eye", "parrant", "st paul", "frontier", "whiskey", "fort snelling", "minnesota history", "person", "all"]
 },
     {
@@ -207,8 +207,8 @@ const blogArticles = [
   "icon": "fa-user",
   "author": "Matt Reicher",
   "date": "October 28, 2025",
-  "image": "https://mnthen.com/images/garcia.jpg",
-  "url": "https://mnthen.com/blog/people/garcia.html",
+  "image": "https://walkingstory.pages.dev/images/garcia.jpg",
+  "url": "https://walkingstory.pages.dev/blog/people/garcia.html",
   "keywords": ["augie", "garcia", "west side", "godfather", "music", "rock n roll", "person", "all"]
 },
   {
@@ -217,8 +217,8 @@ const blogArticles = [
   "icon": "fa-building",
   "author": "Matt Reicher",
   "date": "July 9, 2025",
-  "image": "https://mnthen.com/images/exhibit/apple1.jpg",
-  "url": "https://mnthen.com/blog/place/appleton.html",
+  "image": "https://walkingstory.pages.dev/images/exhibit/apple1.jpg",
+  "url": "https://walkingstory.pages.dev/blog/place/appleton.html",
   "keywords": ["fallen", "veterans", "Appleton", "memorial", "western", "place", "all"]
 },
   {
@@ -227,8 +227,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "May 28, 2025",
-    "image": "https://mnthen.com/images/exhibit/gazebo.jpg",
-    "url": "https://mnthen.com/blog/place/geist.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/gazebo.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/geist.html",
     "keywords": ["gazebo", "park", "White Bear Lake", "Matoska", "wedding", "place", "all"]
   },
   {
@@ -237,8 +237,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "May 8, 2025",
-    "image": "https://mnthen.com/images/mill-explosion.webp",
-    "url": "https://mnthen.com/blog/event/washburn_mill.html",
+    "image": "https://walkingstory.pages.dev/images/mill-explosion.webp",
+    "url": "https://walkingstory.pages.dev/blog/event/washburn_mill.html",
     "keywords": ["flour", "mill", "Washburn", "Minneapolis", "explosion", "event", "all"]
   },
   {
@@ -247,8 +247,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "February 25, 2025",
-    "image": "https://mnthen.com/images/exhibit/molter.jpg",
-    "url": "https://mnthen.com/blog/people/molter.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/molter.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/molter.html",
     "keywords": ["root beer", "BWCA", "Northwoods", "Boundary Waters", "Root Beer Lady", "person", "all"]
   },
   {
@@ -257,8 +257,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "February 25, 2025",
-    "image": "https://mnthen.com/images/matthews.jpg",
-    "url": "https://mnthen.com/blog/event/matthews.html",
+    "image": "https://walkingstory.pages.dev/images/matthews.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/matthews.html",
     "keywords": ["minneapolis", "mpls", "unsolved", "true crime", "crime", "event", "all"]
   },
   {
@@ -267,8 +267,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "February 9, 2025",
-    "image": "https://mnthen.com/images/thamm.jpg",
-    "url": "https://mnthen.com/blog/people/thamm.html",
+    "image": "https://walkingstory.pages.dev/images/thamm.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/thamm.html",
     "keywords": ["beer", "brewer", "Hamm", "st paul", "Swede Hollow", "bluff", "east side", "person", "all"]
   },
   {
@@ -277,8 +277,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "February 7, 2025",
-    "image": "https://mnthen.com/images/exhibit/orth.jpg",
-    "url": "https://mnthen.com/blog/people/orth.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/orth.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/orth.html",
     "keywords": ["beer", "brewer", "Orth", "minneapolis", "Minneapolis", "northeast", "nordeast", "person", "all"]
   },
   {
@@ -287,8 +287,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "February 1, 2025",
-    "image": "https://mnthen.com/images/arbogast.jpg",
-    "url": "https://mnthen.com/blog/event/arbogast.html",
+    "image": "https://walkingstory.pages.dev/images/arbogast.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/arbogast.html",
     "keywords": ["saint paul", "st. paul", "unsolved", "true crime", "crime", "event", "all"]
   },
   {
@@ -297,8 +297,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "November 23, 2024",
-    "image": "https://mnthen.com/images/exhibit/hamms_bear.jpg",
-    "url": "https://mnthen.com/blog/people/hamms_bear.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/hamms_bear.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/hamms_bear.html",
     "keywords": ["saint paul", "st. paul", "hamms", "beer", "advertising", "cartoon", "person", "all"]
   },
   {
@@ -307,8 +307,8 @@ const blogArticles = [
     "icon": "fa-calendar", 
     "author": "Matt Reicher",
     "date": "November 13, 2024",  
-    "image": "https://mnthen.com/images/exhibit/northfield.jpg", 
-    "url": "https://mnthen.com/blog/event/northfield.html", 
+    "image": "https://walkingstory.pages.dev/images/exhibit/northfield.jpg", 
+    "url": "https://walkingstory.pages.dev/blog/event/northfield.html", 
     "keywords": ["northfield", "bank", "raid", "James", "Younger", "event", "all"]
   },
   {
@@ -317,8 +317,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "November 1, 2024",
-    "image": "https://mnthen.com/images/prom1.webp",
-    "url": "https://mnthen.com/blog/place/prom.html",
+    "image": "https://walkingstory.pages.dev/images/prom1.webp",
+    "url": "https://walkingstory.pages.dev/blog/place/prom.html",
     "keywords": ["saint paul", "st. paul", "prom", "ballroom", "big band", "university", "place", "all"]
   },
   {
@@ -327,8 +327,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "October 31, 2024",
-    "image": "https://mnthen.com/images/exhibit/caprath.jpg",
-    "url": "https://mnthen.com/blog/place/caprath.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/caprath.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/caprath.html",
     "keywords": ["saint paul", "st. paul", "capitol", "rathskeller", "cafeteria", "German", "place", "all"]
   },
   {
@@ -337,8 +337,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "October 30, 2024",
-    "image": "https://mnthen.com/images/boom1.jpg",
-    "url": "https://mnthen.com/blog/place/boomsite.html",
+    "image": "https://walkingstory.pages.dev/images/boom1.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/boomsite.html",
     "keywords": ["Stillwater", "logging", "nature", "river", "place", "St. Croix", "all"]
   },
   {
@@ -347,8 +347,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "September 1, 2024",
-    "image": "https://mnthen.com/images/merriam_house.jpg",
-    "url": "https://mnthen.com/blog/place/merriam_mansion.html",
+    "image": "https://walkingstory.pages.dev/images/merriam_house.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/merriam_mansion.html",
     "keywords": ["saint paul", "st. paul", "merriam", "mansion", "capitol", "park", "cass", "place", "all"]
   },
   {
@@ -357,8 +357,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "August 30, 2024",  
-    "image": "https://mnthen.com/images/hamms_1880.jpg",
-    "url": "https://mnthen.com/blog/people/keller.html",
+    "image": "https://walkingstory.pages.dev/images/hamms_1880.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/keller.html",
     "keywords": ["saint paul", "st. paul", "beer", "brewer", "pioneer", "keller", "person", "all"]
   },
   {
@@ -367,8 +367,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "August 24, 2024",
-    "image": "https://mnthen.com/images/exhibit/whiskey.jpg",
-    "url": "https://mnthen.com/blog/people/whiskey.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/whiskey.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/whiskey.html",
     "keywords": ["saint paul", "st. paul", "fort snelling", "army", "horse", "grave", "person", "all"]
   },
   {
@@ -377,8 +377,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "August 8, 2024",
-    "image": "https://mnthen.com/images/weckman.jpg",
-    "url": "https://mnthen.com/blog/people/weckman.html",
+    "image": "https://walkingstory.pages.dev/images/weckman.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/weckman.html",
     "keywords": ["hot dog", "St. Paul", "Saint Paul", "vendor", "person", "george", "weckman", "all"]
   },
   {
@@ -387,8 +387,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "August 6, 2024",  // ← FIXED: "2924" → "2024"
-    "image": "https://mnthen.com/images/nyes.webp",
-    "url": "https://mnthen.com/blog/place/nyes.html",
+    "image": "https://walkingstory.pages.dev/images/nyes.webp",
+    "url": "https://walkingstory.pages.dev/blog/place/nyes.html",
     "keywords": ["northeast", "mpls", "minneapolis", "nyes", "polish", "dance", "place", "all"]
   },
   {
@@ -397,8 +397,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "August 5, 2024",
-    "image": "https://mnthen.com/images/bones.jpg",
-    "url": "https://mnthen.com/blog/people/bones.html",
+    "image": "https://walkingstory.pages.dev/images/bones.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/bones.html",
     "keywords": ["saint paul", "st paul", "bones", "rice", "north end", "person", "all"]
   },
   {
@@ -407,8 +407,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "August 5, 2024",
-    "image": "https://mnthen.com/images/fire_1893.jpg",
-    "url": "https://mnthen.com/blog/event/NE_fire_1893.html",
+    "image": "https://walkingstory.pages.dev/images/fire_1893.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/NE_fire_1893.html",
     "keywords": ["northeast", "mpls", "minneapolis", "fire", "grain belt", "event", "all"]
   },
   {
@@ -417,8 +417,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "August 4, 2024",
-    "image": "https://mnthen.com/images/dottie.jpg",
-    "url": "https://mnthen.com/blog/people/dottie.html",
+    "image": "https://walkingstory.pages.dev/images/dottie.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/dottie.html",
     "keywords": ["minneapolis", "mpls", "bicycle", "bike", "race", "dottie", "person", "all"]
   },
   {
@@ -427,8 +427,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "August 3, 2024",
-    "image": "https://mnthen.com/images/exhibit/pillbox.jpg",
-    "url": "https://mnthen.com/blog/place/pillbox.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/pillbox.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/pillbox.html",
     "keywords": ["saint paul", "st. paul", "baseball", "Saints", "sports", "ballpark", "place", "all"]
   },
   {
@@ -437,8 +437,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "May 14, 2024",
-    "image": "https://mnthen.com/images/reds_savoy.jpg",
-    "url": "https://mnthen.com/blog/place/reds_savoy.html",
+    "image": "https://walkingstory.pages.dev/images/reds_savoy.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/reds_savoy.html",
     "keywords": ["saint paul", "st. paul", "pizza", "Savoy", "savoy", "bar", "place", "all"]
   },
   {
@@ -447,8 +447,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "May 12, 2024",
-    "image": "https://mnthen.com/images/bucketo.jpg",
-    "url": "https://mnthen.com/blog/place/bucket_of_blood.html",
+    "image": "https://walkingstory.pages.dev/images/bucketo.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/bucket_of_blood.html",
     "keywords": ["saint paul", "st. paul", "saloon", "bucket", "place", "all"]
   },
   {
@@ -457,8 +457,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "April 27, 2024",
-    "image": "https://mnthen.com/images/exhibit/clifford1.jpg",
-    "url": "https://mnthen.com/blog/people/clifford.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/clifford1.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/clifford.html",
     "keywords": ["brothel", "St. Paul", "Saint Paul", "gangster", "person", "Nina", "all"]
   },
   {
@@ -467,8 +467,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "April 27, 2024",
-    "image": "https://mnthen.com/images/exhibit/hamm_kidnap.jpg",
-    "url": "https://mnthen.com/blog/event/hamm_kidnap.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/hamm_kidnap.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/hamm_kidnap.html",
     "keywords": ["kidnapping", "st. paul", "saint paul", "gangster", "Karpis", "Barker", "event", "all"]
   },
   {
@@ -477,8 +477,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "November 12. 2023",
-    "image": "https://mnthen.com/images/exhibit/hamm_mansion.jpg",
-    "url": "https://mnthen.com/blog/place/stp_hamm_mansion.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/hamm_mansion.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/stp_hamm_mansion.html",
     "keywords": ["saint paul", "st. paul", "hamm", "mansion", "east side", "place", "all"]
   },
   {
@@ -487,8 +487,8 @@ const blogArticles = [
    "icon": "fa-building",
    "author": "Matt Reicher",
    "date": "October 8, 2023",
-   "image": "https://mnthen.com/images/exhibit/summit.webp",
-   "url": "https://mnthen.com/blog/place/summit.html",
+   "image": "https://walkingstory.pages.dev/images/exhibit/summit.webp",
+   "url": "https://walkingstory.pages.dev/blog/place/summit.html",
    "keywords": ["saint paul", "st. paul", "summit", "beer", "brewery", "university", "place", "all"]
   },
   {
@@ -497,8 +497,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "October 4, 2023",
-    "image": "https://mnthen.com/images/exhibit/dakota_38.jpg",
-    "url": "https://mnthen.com/blog/event/dakota_conflict.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/dakota_38.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/dakota_conflict.html",
     "keywords": ["Dakota", "dakota", "Mankato", "1982", "war", "conflict", "event", "all"]
   },
   {
@@ -507,8 +507,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "September 4, 2023",
-    "image": "https://mnthen.com/images/exhibit/eyedea.jpg",
-    "url": "https://mnthen.com/blog/people/eyedea_larsen.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/eyedea.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/eyedea_larsen.html",
     "keywords": ["saint paul", "st. paul", "rap", "hip", "hop", "Rhymesayers", "person", "all"]
   },
   {
@@ -517,8 +517,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "September 1, 2023",
-    "image": "https://www.mnthen.com/images/blog/lincoln_ct.jpg",
-    "url": "https://mnthen.com/blog/event/shootout_lincoln_ct.html",
+    "image": "https://www.walkingstory.pages.dev/images/blog/lincoln_ct.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/shootout_lincoln_ct.html",
     "keywords": ["saint paul", "st. paul", "gangster", "lincoln", "Lincoln", "Dillinger", "dillinger", "event", "all"]
   },
   {
@@ -527,8 +527,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "August 29, 2023",
-    "image": "https://mnthen.com/images/gangster_bremer_kidnap1.jpg",
-    "url": "https://mnthen.com/blog/event/bremer_kidnap.html",
+    "image": "https://walkingstory.pages.dev/images/gangster_bremer_kidnap1.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/bremer_kidnap.html",
     "keywords": ["saint paul", "st. paul", "bremer", "kidnap", "kidnapping", "gangster", "event", "all"]
   },
   {
@@ -537,8 +537,8 @@ const blogArticles = [
     "icon": "fa-calendar",
     "author": "Matt Reicher",
     "date": "August 23, 2023",
-    "image": "https://mnthen.com/images/blog/gangster_erickson.jpg",
-    "url": "https://mnthen.com/blog/event/erickson.html",
+    "image": "https://walkingstory.pages.dev/images/blog/gangster_erickson.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/erickson.html",
     "keywords": ["saint paul", "st. paul", "gangster", "barker", "karpis", "shooting", "event", "all"]
   },
   {
@@ -547,8 +547,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "August 21, 2023",
-    "image": "https://mnthen.com/images/van_meter_header.jpg",
-    "url": "https://mnthen.com/blog/event/van_meter.html",
+    "image": "https://walkingstory.pages.dev/images/van_meter_header.jpg",
+    "url": "https://walkingstory.pages.dev/blog/event/van_meter.html",
     "keywords": ["saint paul", "st. paul", "gangster", "dillinger", "Dillinger", "shooting", "van meter", "Van Meter", "event", "all"]
   },
   {
@@ -557,8 +557,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "July 24, 2023",
-    "image": "https://mnthen.com/images/blog/mpls_gramma_b_1.jpg",
-    "url": "https://mnthen.com/blog/place/mpls_gramma_b.html",
+    "image": "https://walkingstory.pages.dev/images/blog/mpls_gramma_b_1.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/mpls_gramma_b.html",
     "keywords": ["northeast", "Northeast", "Minneapolis", "saloon", "bar", "place", "all"]
   },
   {
@@ -567,8 +567,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "July 23, 2023",
-    "image": "https://mnthen.com/images/exhibit/mpls_grain_belt.jpg",
-    "url": "https://mnthen.com/blog/place/mpls_grain_belt.html",
+    "image": "https://walkingstory.pages.dev/images/exhibit/mpls_grain_belt.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/mpls_grain_belt.html",
     "keywords": ["premium", "grain belt", "sign", "minneapolis", "Minneapolis", "beer", "place", "all"]
   },
   {
@@ -577,8 +577,8 @@ const blogArticles = [
     "icon": "fa-building",
     "author": "Matt Reicher",
     "date": "July 22, 2023",
-    "image": "https://mnthen.com/images/blog/wildwood_2.jpg",
-    "url": "https://mnthen.com/blog/place/wildwood.html",
+    "image": "https://walkingstory.pages.dev/images/blog/wildwood_2.jpg",
+    "url": "https://walkingstory.pages.dev/blog/place/wildwood.html",
     "keywords": ["amusement", "park", "mahtomedi", "wildwood", "streetcar", "place", "all"]
   },
   {
@@ -587,8 +587,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "July 17, 2023",
-    "image": "https://mnthen.com/images/blog/olson.jpg",
-    "url": "https://mnthen.com/blog/people/olson.html",
+    "image": "https://walkingstory.pages.dev/images/blog/olson.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/olson.html",
     "keywords": ["saint paul", "st. paul", "politics", "govenor", "olson", "Olson", "person", "all"]
   },
   {
@@ -597,8 +597,8 @@ const blogArticles = [
     "icon": "fa-user",
     "author": "Matt Reicher",
     "date": "July 14, 2023",
-    "image": "https://mnthen.com/images/humphrey_header.jpg",
-    "url": "https://mnthen.com/blog/people/humphrey.html",
+    "image": "https://walkingstory.pages.dev/images/humphrey_header.jpg",
+    "url": "https://walkingstory.pages.dev/blog/people/humphrey.html",
     "keywords": ["saint paul", "st. paul", "humphrey", "Humphrey", "politics", "minneapolis", "Minneapolis", "person", "all"]
   }
 ];

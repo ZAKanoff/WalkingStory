@@ -929,7 +929,7 @@ body.additional-info-open .map-buttons {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-image: url('https://mnthen.com/images/splash_screen.webp');
+  background-image: url('https://walkingstory.pages.dev/images/splash_screen.webp');
   background-size: cover;
   background-position: center;
   z-index: 10000;
@@ -967,7 +967,7 @@ body.additional-info-open .map-buttons {
 #preloader {
   position: fixed;
   inset: 0;
-  background-image: url('https://www.mnthen.com/images/header/mnthen_splash_page.webp'); 
+  background-image: url('https://www.walkingstory.pages.dev/images/header/mnthen_splash_page.webp'); 
   background-size: cover;
   background-position: center;
   display: flex;

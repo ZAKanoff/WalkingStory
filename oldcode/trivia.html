@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#f5f7fa">
 <meta name="description" content="Play Minnesota Then History Trivia: three quick rounds, fifteen questions, and one shot at the leaderboard.">
 <title>Minnesota Then — History Trivia</title>
-<link rel="icon" type="image/png" href="https://www.mnthen.com/favicon.png">
-<link rel="icon" type="image/x-icon" href="https://www.mnthen.com/favicon.ico">
+<link rel="icon" type="image/png" href="https://walkingstory.pages.dev/favicon.png">
+<link rel="icon" type="image/x-icon" href="https://walkingstory.pages.dev/favicon.ico">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com https://securetoken.googleapis.com https://cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; connect-src 'self' https://walkingstory-908fe-default-rtdb.firebaseio.com wss://walkingstory-908fe-default-rtdb.firebaseio.com https://identitytoolkit.googleapis.com; img-src 'self' data: https:; frame-ancestors 'none';">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="X-Frame-Options" content="DENY">
@@ -499,12 +499,12 @@ body.game-active .main-content > #results:not([hidden]) > * {
 </head>
 <body>
 <header class="site-header">
-  <a class="header-logo" href="https://www.mnthen.com/" aria-label="Minnesota Then home">
-    <img src="https://www.mnthen.com/images/logo.webp" alt="">Minnesota Then
+  <a class="header-logo" href="https://walkingstory.pages.dev/" aria-label="Minnesota Then home">
+    <img src="/images/logo.webp" alt="">Minnesota Then
   </a>
   <nav aria-label="Main navigation">
     <ul class="header-nav">
-      <li><a href="https://www.mnthen.com/">Home</a></li>
+      <li><a href="https://walkingstory.pages.dev/">Home</a></li>
       <li><button type="button" class="nav-link" id="rulesOpen">Rules</button></li>
       <li><button type="button" class="nav-link" id="leaderboardOpen">Leaderboard</button></li>
     </ul>
@@ -721,7 +721,7 @@ body.game-active .main-content > #results:not([hidden]) > * {
       </ul>
     </div>
 
-    <p class="rules-note">By creating an account, you agree to our <a href="https://mnthen.com/privacy_terms.html" target="_blank" rel="noopener">Privacy Policy and Terms of Service</a>.</p>
+    <p class="rules-note">By creating an account, you agree to our <a href="/privacy_terms.html" target="_blank" rel="noopener">Privacy Policy and Terms of Service</a>.</p>
   </div>
 </dialog>
 
@@ -760,31 +760,31 @@ body.game-active .main-content > #results:not([hidden]) > * {
   <div class="footer-inner">
     <div class="footer-top">
       <div>
-        <div class="footer-brand"><img src="https://www.mnthen.com/images/logo.webp" alt="">Minnesota Then</div>
+        <div class="footer-brand"><img src="/images/logo.webp" alt="">Minnesota Then</div>
         <p class="footer-tagline">A free, location-based digital history museum - every step tells a story.</p>
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
         <ul>
-          <li><a href="https://mnthen.com/mnthen_welcome.html">Interactive Map</a></li>
-          <li><a href="https://mnthen.com/blog.html">Blog</a></li>
+          <li><a href="/mnthen_welcome.html">Interactive Map</a></li>
+          <li><a href="/blog.html">Blog</a></li>
           <li><a href="https://mnthen.substack.com" target="_blank" rel="noopener noreferrer">Substack</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Project</h4>
         <ul>
-          <li><a href="https://mnthen.com/article/thesis_project.pdf" target="_blank" rel="noopener noreferrer">Thesis Paper</a></li>
-          <li><a href="https://mnthen.com/ourteam.html">Team</a></li>
-          <li><a href="https://mnthen.com/contact">Contact</a></li>
+          <li><a href="/article/thesis_project.pdf" target="_blank" rel="noopener noreferrer">Thesis Paper</a></li>
+          <li><a href="/ourteam.html">Team</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Resources</h4>
         <ul>
-          <li><a href="https://mnthen.com/faq.html">Help Center</a></li>
+          <li><a href="/faq.html">Help Center</a></li>
           <li><a href="https://github.com/mreicher/MNThen/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-          <li><a href="https://mnthen.com/privacy_terms.html">Privacy &amp; Terms</a></li>
+          <li><a href="/privacy_terms.html">Privacy &amp; Terms</a></li>
         </ul>
       </div>
     </div>
@@ -810,8 +810,8 @@ body.game-active .main-content > #results:not([hidden]) > * {
 const FIREBASE_CONFIG={apiKey: "AIzaSyCaoTkXpt9uWq3RHIn1ezPzave18rZo8-M",authDomain: "walkingstory-908fe.firebaseapp.com",projectId: "walkingstory-908fe",storageBucket: "walkingstory-908fe.firebasestorage.app",messagingSenderId: "638229447755",appId: "1:638229447755:web:df1b0ca2f5a22dd0c239ce",databaseURL: "https://walkingstory-908fe-default-rtdb.firebaseio.com"};
 const SETTINGS={rounds:3,questionsPerRound:5,secondsPerQuestion:30,startingPoints:100,answerEliminationInterval:8,adBreakSeconds:0};
 const PAID_ADS=[]; 
-const SPONSOR_SLOT={label:'Premium Sponsor Space',title:'Your Brand Here',copy:'A premium placement for Minnesota history fans. Reach an engaged, local audience.',cta:'Explore Sponsorships',url:'https://www.mnthen.com/sponsors.html'};
-const HOUSE_ADS=[{label:'From Minnesota Then',title:'History where it happened',copy:'Explore Minnesota stories and historic places in the free interactive map.',cta:'Explore the map',url:'https://www.mnthen.com/mnthen_welcome.html'},{label:'From Minnesota Then Press',title:'Stories worth keeping',copy:'Discover books and independent public history from Minnesota Then.',cta:'Browse Minnesota Then',url:'https://www.mnthen.com/'}];
+const SPONSOR_SLOT={label:'Premium Sponsor Space',title:'Your Brand Here',copy:'A premium placement for Minnesota history fans. Reach an engaged, local audience.',cta:'Explore Sponsorships',url:'https://www.walkingstory.pages.dev/sponsors.html'};
+const HOUSE_ADS=[{label:'From Minnesota Then',title:'History where it happened',copy:'Explore Minnesota stories and historic places in the free interactive map.',cta:'Explore the map',url:'https://www.walkingstory.pages.dev/mnthen_welcome.html'},{label:'From Minnesota Then Press',title:'Stories worth keeping',copy:'Discover books and independent public history from Minnesota Then.',cta:'Browse Minnesota Then',url:'https://www.walkingstory.pages.dev/'}];
 
 let auth=null,db=null,currentUser=null,questionPool=[],game=null,timer=null,remaining=0,nextEliminationAt=0,selected=false,accountReady=false,adCountdownTimer=null, inactivityTimer=null;
 const $=id=>document.getElementById(id);

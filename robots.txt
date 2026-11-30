@@ -46,4 +46,4 @@ User-agent: DotBot
 Disallow: /
 
 # ---------- sitemap ----------
-Sitemap: https://www.mnthen.com/sitemap.xml
+Sitemap: https://www.walkingstory.pages.dev/sitemap.xml

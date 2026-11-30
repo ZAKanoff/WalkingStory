@@ -27,7 +27,7 @@
      const all = window.locationStats.getAllStats();
 
      // 6. Optional: sync to a JSON endpoint
-     window.locationStats.syncToEndpoint("https://api.mnthen.com/stats");
+     window.locationStats.syncToEndpoint("https://api.walkingstory.pages.dev/stats");
 
    ═══════════════════════════════════════════════════════════════ */
 
