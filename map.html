@@ -6800,9 +6800,10 @@ function createBottomActionBar(location) {
             <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
         </button>
         <div class="support-info">${supportHTML}</div>
-        <a href="mailto:mattreicher@protonmail.com?subject=Feedback" target="_blank" rel="noopener noreferrer" class="feedback-email-button" aria-label="Send feedback email">
-            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-        </a>
+        ${location.link ? `
+        <a href="${location.link}" class="feedback-email-button" aria-label="Read this story.">
+            <i class="bi bi-book-fill" aria-hidden="true"></i>
+        </a>` : ''}
     `;
 
     actionBar.querySelector('.source-info-button').onclick = () => {
