@@ -3,15 +3,15 @@
    ============================================ */
 
 :root {
-  --primary:      #08111F;  
-  --primary-mid:  #0D1E35;
-  --link:         #0D47A1;
-  --link-mid:     #1565C0;
-  --link-light:   #1E88E5;
+  --primary:      #001219;  
+  --primary-mid:  #005f73;
+  --link:         #ca6702;
+  --link-mid:     #ee9b00;
+  --link-light:   #e9d8a6;
   --link-pale:    #EDF3FD;
-  --accent:       #E55A00;
-  --accent-hover: #CC5000;
-  --accent-glow:  rgba(229, 90, 0, 0.22);
+  --accent:       #ae2012;
+  --accent-hover: #9b2226;
+  --accent-glow:  rgba(229, 0, 0, 0.22);
   --white:        #FFFFFF;
   --off-white:    #F7F5F0;
   --parchment:    #F2EFE8;
