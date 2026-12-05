@@ -79,7 +79,7 @@ body.modal-open {
   transition: color 0.18s, background 0.18s;
   letter-spacing: 0.01em;
 }
-.nav-exit-link:hover { color: var(--navy); background: var(--parchment); }
+.nav-exit-link:hover { color: var(--primary); background: var(--parchment); }
 
 .mobile-menu-exit {
   display: flex;
@@ -114,7 +114,7 @@ body.modal-open {
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  background: var(--navy);
+  background: var(--primary);
 }
 
 .hero-bg {
@@ -303,7 +303,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.05rem;
-  color: var(--navy);
+  color: var(--primary);
   margin: 0;
 }
 .source-modal-close {
@@ -332,12 +332,12 @@ body.modal-open {
 .source-modal-body p { margin-bottom: 0.4rem; }
 .source-modal-body p:last-child { margin-bottom: 0; }
 .source-modal-body a {
-  color: var(--blue);
+  color: var(--link);
   text-decoration: underline;
   text-underline-offset: 2px;
   transition: color 0.18s;
 }
-.source-modal-body a:hover { color: var(--blue-mid); }
+.source-modal-body a:hover { color: var(--link-mid); }
 
 /* ============================================
    BUTTONS
@@ -348,7 +348,7 @@ body.modal-open {
   align-items: center;
   gap: 0.6rem;
   background: var(--white);
-  color: var(--blue);
+  color: var(--link);
   font-size: 0.95rem;
   font-weight: 700;
   padding: 0.95rem 2.1rem;
@@ -365,7 +365,7 @@ body.modal-open {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  background: var(--blue);
+  background: var(--link);
   color: var(--white);
   font-size: 0.92rem;
   font-weight: 600;
@@ -378,7 +378,7 @@ body.modal-open {
   white-space: nowrap;
 }
 .btn-blue:hover {
-  background: var(--blue-mid);
+  background: var(--link-mid);
   transform: translateY(-2px);
   box-shadow: 0 8px 28px rgba(13,71,161,0.22);
 }
@@ -404,7 +404,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   letter-spacing: -0.025em;
   margin-bottom: 0.75rem;
   line-height: 1.2;
@@ -435,7 +435,7 @@ body.modal-open {
 .path-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
 
 .path-card.field { background: linear-gradient(160deg, #ffffff 0%, #FFF6EF 100%); border-top: 3px solid var(--accent); }
-.path-card.home  { background: linear-gradient(160deg, #ffffff 0%, var(--blue-pale) 100%); border-top: 3px solid var(--blue); }
+.path-card.home  { background: linear-gradient(160deg, #ffffff 0%, var(--link-pale) 100%); border-top: 3px solid var(--link); }
 
 .path-icon {
   width: 52px;
@@ -448,7 +448,7 @@ body.modal-open {
   margin-bottom: 1.5rem;
 }
 .path-card.field .path-icon { background: rgba(229,90,0,0.1); color: var(--accent); }
-.path-card.home  .path-icon { background: rgba(13,71,161,0.1); color: var(--blue); }
+.path-card.home  .path-icon { background: rgba(13,71,161,0.1); color: var(--link); }
 
 .path-eyebrow {
   font-size: 0.65rem;
@@ -458,13 +458,13 @@ body.modal-open {
   margin-bottom: 0.6rem;
 }
 .path-card.field .path-eyebrow { color: var(--accent); }
-.path-card.home  .path-eyebrow { color: var(--blue); }
+.path-card.home  .path-eyebrow { color: var(--link); }
 
 .path-card h3 {
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin-bottom: 0.85rem;
   letter-spacing: -0.02em;
   line-height: 1.25;
@@ -492,7 +492,7 @@ body.modal-open {
 }
 .path-list li i { margin-top: 0.2rem; font-size: 0.7rem; flex-shrink: 0; }
 .path-card.field .path-list li i { color: var(--accent); }
-.path-card.home  .path-list li i { color: var(--blue); }
+.path-card.home  .path-list li i { color: var(--link); }
 
 .path-card .path-cta { margin-top: auto; align-self: flex-start; }
 
@@ -512,7 +512,7 @@ body.modal-open {
   margin-bottom: 1.25rem;
 }
 .zone-tag--field { color: var(--accent); background: rgba(229,90,0,0.08); border: 1px solid rgba(229,90,0,0.18); }
-.zone-tag--home  { color: var(--blue); background: rgba(13,71,161,0.07); border: 1px solid rgba(13,71,161,0.16); }
+.zone-tag--home  { color: var(--link); background: rgba(13,71,161,0.07); border: 1px solid rgba(13,71,161,0.16); }
 
 @media (max-width: 760px) {
   .path-grid { grid-template-columns: 1fr; }
@@ -544,7 +544,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-size: clamp(2.1rem, 3.5vw, 3rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.1;
   letter-spacing: -0.025em;
 }
@@ -609,7 +609,7 @@ body.modal-open {
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin-bottom: 0.6rem;
   letter-spacing: -0.01em;
 }
@@ -623,7 +623,7 @@ body.modal-open {
    MAP CTA STRIP  (now with phone mockup)
    ============================================ */
 .map-strip {
-  background: var(--navy-mid);
+  background: var(--primary-mid);
   padding: 6.5rem 2rem;
   position: relative;
   overflow: hidden;
@@ -740,7 +740,7 @@ body.modal-open {
   overflow: hidden;
   background:
     radial-gradient(circle at 30% 20%, rgba(229,90,0,0.18), transparent 55%),
-    var(--navy);
+    var(--primary);
 }
 .phone-screen img {
   width: 100%;
@@ -768,7 +768,7 @@ body.modal-open {
   align-items: center;
   gap: 0.6rem;
   background: var(--white);
-  color: var(--navy);
+  color: var(--primary);
   padding: 0.65rem 1rem 0.65rem 0.75rem;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-deep);
@@ -829,7 +829,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 3.5vw, 2.4rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.15;
   letter-spacing: -0.025em;
 }
@@ -913,14 +913,14 @@ body.modal-open {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--blue);
+  color: var(--link);
   margin-bottom: 0.55rem;
 }
 .marker-body h3 {
   font-family: var(--font-display);
   font-size: 1.2rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.3;
   margin-bottom: 0.7rem;
   letter-spacing: -0.015em;
@@ -1003,7 +1003,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.35;
   margin-bottom: 0.6rem;
   letter-spacing: -0.015em;
@@ -1021,7 +1021,7 @@ body.modal-open {
   gap: 0.4rem;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--blue);
+  color: var(--link);
   margin-top: auto;
   letter-spacing: 0.01em;
   transition: gap 0.18s, color 0.18s;
@@ -1051,7 +1051,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-size: 1.65rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin-bottom: 0.75rem;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -1092,7 +1092,7 @@ body.modal-open {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: var(--navy);
+  background: var(--primary);
   color: var(--white);
   font-size: 0.875rem;
   font-weight: 700;
@@ -1105,7 +1105,7 @@ body.modal-open {
 .btn-substack:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(8,17,31,0.25);
-  background: var(--navy-mid);
+  background: var(--primary-mid);
 }
 
 
@@ -1136,7 +1136,7 @@ body.modal-open {
   position: fixed;
   inset: 0;
   z-index: 10000;
-  background-color: var(--navy);
+  background-color: var(--primary);
   background-image:
     radial-gradient(ellipse at 50% 0%, rgba(229,90,0,0.10) 0%, transparent 60%),
     linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
@@ -1453,7 +1453,7 @@ body.modal-open {
   font-family: var(--font-display);
   font-size: clamp(1.7rem, 2.6vw, 2.2rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.15;
   letter-spacing: -0.02em;
   margin-bottom: 0.9rem;
@@ -1485,7 +1485,7 @@ body.modal-open {
 .support-modal .source-modal-body { overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 1.5rem 1.75rem 1.75rem; }
 .support-modal h6 {
   font-family: var(--font-display); font-size: 1rem; font-weight: 700;
-  color: var(--navy); margin: 1.5rem 0 0.5rem; letter-spacing: -0.01em;
+  color: var(--primary); margin: 1.5rem 0 0.5rem; letter-spacing: -0.01em;
 }
 .support-modal h6:first-child { margin-top: 0; }
 .support-modal .source-modal-body p { margin-bottom: 0.75rem; }
@@ -1493,7 +1493,7 @@ body.modal-open {
 .support-modal .btn-coffee { color: var(--white); text-decoration: none; }
 .support-modal .modal-link-btn {
   display: inline-flex; align-items: center; padding: 0.8rem 1.25rem; border-radius: var(--radius-md);
-  border: 1px solid var(--rule); color: var(--navy); font-weight: 600; font-size: 0.875rem; text-decoration: none;
+  border: 1px solid var(--rule); color: var(--primary); font-weight: 600; font-size: 0.875rem; text-decoration: none;
 }
 .support-modal .modal-link-btn:hover { background: var(--parchment); }
 @media (max-width: 640px) {
@@ -1566,16 +1566,16 @@ body.modal-open {
 .biz-head .section-rule { justify-content: center; }
 .biz-head h2, .founder h2 {
   font-family: var(--font-display); font-size: clamp(1.9rem, 3.2vw, 2.5rem); font-weight: 700;
-  color: var(--navy); letter-spacing: -0.025em; line-height: 1.18; margin-bottom: 0.85rem;
+  color: var(--primary); letter-spacing: -0.025em; line-height: 1.18; margin-bottom: 0.85rem;
 }
 .biz-head p { font-size: 0.97rem; color: var(--gray-600); line-height: 1.75; }
 
 .path-grid.three { grid-template-columns: repeat(3, 1fr); }
 .path-grid.two { grid-template-columns: repeat(2, 1fr); }
 .path-grid.three .path-card { padding: 2.25rem 1.85rem; }
-.path-card.press { background: linear-gradient(160deg, #ffffff 0%, var(--parchment) 100%); border-top: 3px solid var(--navy); }
-.path-card.press .path-icon { background: rgba(8,17,31,0.07); color: var(--navy); }
-.path-card.press .path-eyebrow, .path-card.press .path-list li i { color: var(--navy); }
+.path-card.press { background: linear-gradient(160deg, #ffffff 0%, var(--parchment) 100%); border-top: 3px solid var(--primary); }
+.path-card.press .path-icon { background: rgba(8,17,31,0.07); color: var(--primary); }
+.path-card.press .path-eyebrow, .path-card.press .path-list li i { color: var(--primary); }
 .path-card .path-link { margin-top: auto; align-self: flex-start; }
 
 .timeline {
@@ -1597,9 +1597,9 @@ body.modal-open {
 }
 .map-points li b { font-family: var(--font-display); color: var(--accent); flex-shrink: 0; }
 
-.book-meta { font-size: 0.8rem !important; font-weight: 600; letter-spacing: 0.04em; color: var(--navy) !important; }
+.book-meta { font-size: 0.8rem !important; font-weight: 600; letter-spacing: 0.04em; color: var(--primary) !important; }
 
-.dark-band { background: var(--navy-mid); position: relative; overflow: hidden; padding: var(--section-pad) 2rem; }
+.dark-band { background: var(--primary-mid); position: relative; overflow: hidden; padding: var(--section-pad) 2rem; }
 .dark-band::before {
   content: ''; position: absolute; inset: 0;
   background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
@@ -1624,13 +1624,13 @@ body.modal-open {
 .founder { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
 .founder > div > p { font-size: 0.95rem; color: var(--gray-600); line-height: 1.8; margin-bottom: 1rem; }
 .standards {
-  list-style: none; border: 1px solid var(--rule); border-top: 3px solid var(--blue);
+  list-style: none; border: 1px solid var(--rule); border-top: 3px solid var(--link);
   border-radius: var(--radius-lg); background: var(--white); box-shadow: var(--shadow-card); padding: 0.5rem 1.75rem;
 }
 .standards li { display: flex; gap: 1rem; padding: 1.25rem 0; }
 .standards li + li { border-top: 1px solid var(--rule); }
-.standards i { color: var(--blue); width: 1.25rem; margin-top: 0.25rem; flex-shrink: 0; text-align: center; }
-.standards h3 { font-size: 0.95rem; color: var(--navy); margin-bottom: 0.25rem; }
+.standards i { color: var(--link); width: 1.25rem; margin-top: 0.25rem; flex-shrink: 0; text-align: center; }
+.standards h3 { font-size: 0.95rem; color: var(--primary); margin-bottom: 0.25rem; }
 .standards p { font-size: 0.85rem; color: var(--gray-600); line-height: 1.65; }
 
 @media (max-width: 960px) {
@@ -1662,7 +1662,7 @@ body.modal-open {
 .trivia-copy .section-rule-pin { color: var(--accent); }
 .trivia-copy h2 {
   font-family: var(--font-display); font-size: clamp(2.1rem, 3.5vw, 3rem); font-weight: 700;
-  color: var(--navy); letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 1rem;
+  color: var(--primary); letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 1rem;
 }
 .trivia-copy > p { font-size: 0.97rem; color: var(--gray-600); line-height: 1.75; }
 .trivia-points { list-style: none; margin: 1.5rem 0 2rem; display: grid; gap: 0.75rem; }
@@ -1672,7 +1672,7 @@ body.modal-open {
 .trivia-note { font-size: 0.8rem; color: var(--gray-600); }
 
 .trivia-card {
-  background: linear-gradient(155deg, var(--navy-mid), var(--navy)); color: var(--white);
+  background: linear-gradient(155deg, var(--primary-mid), var(--primary)); color: var(--white);
   border-radius: var(--radius-lg); border-top: 3px solid var(--accent);
   padding: 2rem; box-shadow: var(--shadow-deep);
 }
@@ -1832,7 +1832,7 @@ body.modal-open {
   <div class="biz-inner">
     <div class="biz-head reveal">
       <div class="section-rule">
-        <div class="section-rule-pin" style="color:var(--navy)"><i class="fas fa-map-pin" aria-hidden="true"></i> What We Do</div>
+        <div class="section-rule-pin" style="color:var(--primary)"><i class="fas fa-map-pin" aria-hidden="true"></i> What We Do</div>
       </div>
       <h2 id="work-title">Public history, built around place.</h2>
       <p>Minnesota Then is an independent public history publisher. We research Minnesota&rsquo;s past and share it on location, online, and in print.</p>
@@ -1979,7 +1979,7 @@ body.modal-open {
     <div class="section-header">
       <div class="section-header-text reveal">
         <div class="section-rule">
-          <div class="section-rule-pin" style="color:var(--blue)">
+          <div class="section-rule-pin" style="color:var(--link)">
             <i class="fas fa-map-pin" aria-hidden="true"></i>
             Our Work
           </div>
@@ -2166,7 +2166,7 @@ body.modal-open {
 <div class="support-strip" role="complementary" aria-label="Support Minnesota Then">
   <div class="support-card reveal">
     <div class="section-rule" style="justify-content:center; margin-bottom:1rem;">
-      <div class="section-rule-pin" style="color:var(--blue)">
+      <div class="section-rule-pin" style="color:var(--link)">
         <i class="fas fa-map-pin" aria-hidden="true"></i>
         Stay Connected
       </div>

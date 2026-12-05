@@ -66,7 +66,7 @@
   }
 
   body {
-    background-color: var(--navy);
+    background-color: var(--primary);
     background-image:
       linear-gradient(135deg, rgba(8, 17, 31, 0.92), rgba(13, 30, 53, 0.85)),
       url('https://walkingstory.pages.dev/images/bg/welcome_bg.jpg');
@@ -93,7 +93,7 @@
     display: none;
     position: fixed;
     top: 0; left: 0; right: 0;
-    background: var(--navy-mid);
+    background: var(--primary-mid);
     color: rgba(255,255,255,0.9);
     text-align: center;
     padding: 0.7rem 1.25rem;
@@ -163,7 +163,7 @@
   .safety-title {
     font-family: var(--font-display);
     font-size: var(--fs-title);
-    color: var(--navy);
+    color: var(--primary);
     margin-bottom: var(--sp-gap);
     font-weight: 700;
     line-height: 1.15;
@@ -183,7 +183,7 @@
   .policy-link {
     font-weight: 700;
     text-decoration: none;
-    color: var(--navy);
+    color: var(--primary);
   }
 
   /* Action buttons */
@@ -231,7 +231,7 @@
 
   .btn-secondary:hover, .btn-secondary:focus-visible {
     background: var(--parchment);
-    color: var(--navy);
+    color: var(--primary);
     border-color: var(--gray-400);
   }
 
@@ -262,7 +262,7 @@
   .info-btn {
     background: var(--white);
     border: 1px solid var(--rule);
-    color: var(--blue);
+    color: var(--link);
     padding: clamp(0.55rem, 1.6vh, 0.7rem) 1.1rem;
     border-radius: var(--radius-md);
     cursor: pointer;
@@ -279,8 +279,8 @@
 
   .info-btn:hover, .info-btn:focus-visible {
     box-shadow: var(--shadow-card);
-    border-color: var(--blue-light);
-    color: var(--navy);
+    border-color: var(--link-light);
+    color: var(--primary);
   }
 
   /* Secondary modals */
@@ -347,13 +347,13 @@
 
   .modal-close:hover, .modal-close:focus-visible {
     background: var(--gray-200);
-    color: var(--navy);
+    color: var(--primary);
   }
 
   .modal-title {
     font-family: var(--font-display);
     font-size: 1.5rem;
-    color: var(--navy);
+    color: var(--primary);
     margin-bottom: 1.1rem;
     font-weight: 700;
     padding-right: 2.5rem;
@@ -370,7 +370,7 @@
 
   .secondary-modal-content h3 {
     font-family: var(--font-body);
-    color: var(--navy);
+    color: var(--primary);
     font-size: 0.82rem;
     text-transform: uppercase;
     letter-spacing: 0.09em;
@@ -430,14 +430,14 @@
   /* Desktop help section */
   #desktopHelpSection {
     display: none;
-    background: var(--blue-pale);
+    background: var(--link-pale);
     border-radius: var(--radius-md);
     padding: 1.1rem;
     margin-top: 1rem;
-    border-left: 3px solid var(--blue);
+    border-left: 3px solid var(--link);
   }
 
-  #desktopHelpSection h3 { margin-top: 0; color: var(--blue); }
+  #desktopHelpSection h3 { margin-top: 0; color: var(--link); }
 
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }

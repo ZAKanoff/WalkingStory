@@ -42,7 +42,7 @@
    ============================================ */
 .search-strip {
   position: relative;
-  background-color: var(--navy);
+  background-color: var(--primary);
   background-image: radial-gradient(rgba(255,255,255,0.035) 1px, transparent 1px);
   background-size: 22px 22px;
   border-bottom: 1px solid rgba(255,255,255,0.07);
@@ -129,7 +129,7 @@
    ============================================ */
 .big-story {
   position: relative;
-  background: var(--navy);
+  background: var(--primary);
   min-height: 560px;
   display: flex;
   align-items: flex-end;
@@ -298,7 +298,7 @@
    ============================================ */
 .content-section { background: var(--white); padding: var(--section-pad) 2rem; }
 .content-section.alt-bg { background: var(--off-white); }
-.content-section.dark-bg { background: var(--navy); }
+.content-section.dark-bg { background: var(--primary); }
 .content-inner { max-width: 1200px; margin: 0 auto; }
 
 .section-header {
@@ -313,7 +313,7 @@
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 2.8vw, 2.1rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.15;
   letter-spacing: -0.025em;
 }
@@ -353,7 +353,7 @@
   align-items: start;
 }
 .dispatch-panel {
-  background: var(--navy-mid);
+  background: var(--primary-mid);
   border: 1px solid rgba(255,255,255,0.08);
   border-radius: var(--radius-lg);
   padding: 2.25rem;
@@ -445,7 +445,7 @@
   overflow: hidden;
 }
 .calendar-header-bar {
-  background: var(--navy);
+  background: var(--primary);
   color: var(--white);
   padding: 1.1rem 1.25rem;
   text-align: center;
@@ -516,7 +516,7 @@
   justify-content: center;
   color: var(--gray-800);
 }
-.calendar-day:hover { background: var(--blue-pale); color: var(--blue); }
+.calendar-day:hover { background: var(--link-pale); color: var(--link); }
 .calendar-day.other-month { color: var(--gray-400); background: var(--off-white); cursor: default; }
 .calendar-day.other-month:hover { background: var(--off-white); color: var(--gray-400); }
 .calendar-day.today {
@@ -535,7 +535,7 @@
   transform: translateX(-50%);
   width: 3px;
   height: 3px;
-  background: var(--blue);
+  background: var(--link);
   border-radius: 50%;
 }
 .calendar-day.has-events.today::after { background: rgba(255,255,255,0.7); }
@@ -549,7 +549,7 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: var(--navy);
+  background: var(--primary);
 }
 .then-now-bg {
   position: absolute;
@@ -723,12 +723,12 @@
   font-family: var(--font-display);
   font-size: 1.05rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin: 0 0 0.5rem 0;
   line-height: 1.3;
   letter-spacing: -0.01em;
 }
-.deeper-item:hover h3 { color: var(--blue); }
+.deeper-item:hover h3 { color: var(--link); }
 .deeper-item p {
   color: var(--gray-600);
   font-size: 0.83rem;
@@ -739,7 +739,7 @@
 .deeper-item-link {
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -771,12 +771,12 @@
   font-family: var(--font-display);
   font-size: 1.08rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.3;
   margin-bottom: 0.35rem;
   letter-spacing: -0.01em;
 }
-.archive-row:hover .archive-row-title { color: var(--blue); }
+.archive-row:hover .archive-row-title { color: var(--link); }
 .archive-row-blurb {
   color: var(--gray-600);
   font-size: 0.85rem;
@@ -803,7 +803,7 @@
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 3vw, 2.1rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.2;
   letter-spacing: -0.025em;
   margin-bottom: 0.9rem;
@@ -872,7 +872,7 @@
   to   { opacity: 1; transform: translateY(0) scale(1); }
 }
 .modal-header-bar {
-  background: var(--navy);
+  background: var(--primary);
   color: var(--white);
   padding: 1.2rem 1.5rem;
   text-align: center;
@@ -903,14 +903,14 @@
   color: var(--gray-600);
 }
 .modal-events p:last-child { margin-bottom: 0; }
-.modal-events strong { color: var(--navy); font-weight: 600; }
+.modal-events strong { color: var(--primary); font-weight: 600; }
 .modal-footer-bar {
   padding: 1.2rem 1.5rem;
   text-align: center;
   border-top: 1px solid var(--rule);
 }
 .modal-close-btn {
-  background: var(--navy);
+  background: var(--primary);
   border: none;
   color: var(--white);
   font-size: 0.875rem;
@@ -922,7 +922,7 @@
   letter-spacing: 0.01em;
   transition: background 0.18s;
 }
-.modal-close-btn:hover { background: var(--navy-mid); }
+.modal-close-btn:hover { background: var(--primary-mid); }
 .loading-events {
   display: flex;
   align-items: center;
@@ -1162,7 +1162,7 @@
       <div class="section-header reveal">
         <div class="section-header-text">
           <div class="section-rule">
-            <div class="section-rule-pin" style="color:var(--navy)">
+            <div class="section-rule-pin" style="color:var(--primary)">
               <i class="fas fa-map-pin" aria-hidden="true"></i>
               Lost Minnesota
             </div>
@@ -1218,7 +1218,7 @@
       <div class="section-header reveal">
         <div class="section-header-text">
           <div class="section-rule">
-            <div class="section-rule-pin" style="color:var(--blue)">
+            <div class="section-rule-pin" style="color:var(--link)">
               <i class="fas fa-map-pin" aria-hidden="true"></i>
               Go Deeper
             </div>
@@ -1256,7 +1256,7 @@
   <section class="subscribe-strip" aria-labelledby="subscribe-title">
     <div class="subscribe-inner reveal">
       <div class="section-rule" style="justify-content:center;">
-        <div class="section-rule-pin" style="color:var(--blue)">
+        <div class="section-rule-pin" style="color:var(--link)">
           <i class="fas fa-map-pin" aria-hidden="true"></i>
           The Newsletter
         </div>

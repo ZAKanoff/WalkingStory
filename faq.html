@@ -45,7 +45,7 @@
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  background: var(--navy);
+  background: var(--primary);
   padding-top: 68px;
 }
 .subpage-hero .hero-bg {
@@ -183,7 +183,7 @@
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.05rem;
-  color: var(--navy);
+  color: var(--primary);
   margin: 0;
 }
 .source-modal-close {
@@ -231,7 +231,7 @@
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 3vw, 2.4rem);
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   line-height: 1.15;
   letter-spacing: -0.025em;
   margin-bottom: 1rem;
@@ -263,7 +263,7 @@
 }
 .faq-search input:focus {
   outline: none;
-  border-color: var(--blue);
+  border-color: var(--link);
   box-shadow: 0 0 0 3px var(--accent-glow);
 }
 .faq-search button {
@@ -323,14 +323,14 @@
   background: rgba(229,90,0,0.07);
   border-radius: var(--radius-md);
 }
-.help-card:nth-child(2) .help-icon { color: var(--blue); background: rgba(13,71,161,0.07); }
-.help-card:nth-child(3) .help-icon { color: var(--navy); background: rgba(8,17,31,0.07); }
+.help-card:nth-child(2) .help-icon { color: var(--link); background: rgba(13,71,161,0.07); }
+.help-card:nth-child(3) .help-icon { color: var(--primary); background: rgba(8,17,31,0.07); }
 
 .help-card h3 {
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin-bottom: 0.6rem;
   letter-spacing: -0.01em;
 }
@@ -344,7 +344,7 @@
 .help-link {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--blue);
+  color: var(--link);
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -356,7 +356,7 @@
   cursor: pointer;
   font-family: var(--font-body);
 }
-.help-link:hover { gap: 0.65rem; border-bottom-color: var(--blue); }
+.help-link:hover { gap: 0.65rem; border-bottom-color: var(--link); }
 
 /* ============================================
    FAQ ACCORDION
@@ -377,7 +377,7 @@
 .faq-question {
   padding: 1.25rem 1.5rem;
   font-weight: 600;
-  color: var(--navy);
+  color: var(--primary);
   cursor: pointer;
   position: relative;
   display: flex;
@@ -413,7 +413,7 @@
 }
 .search-results-display h2 {
   font-family: var(--font-display);
-  color: var(--navy);
+  color: var(--primary);
   margin-bottom: 1.5rem;
   font-size: 1.5rem;
 }
@@ -426,7 +426,7 @@
   display: block;
   font-size: 1.1rem;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--link);
   margin-bottom: 0.5rem;
 }
 .result-item a:hover { text-decoration: underline; }
@@ -438,7 +438,7 @@
   padding: 2rem 1rem;
 }
 .no-results i { font-size: 2.5rem; color: var(--gray-200); margin-bottom: 1rem; }
-.no-results h3 { font-family: var(--font-display); color: var(--navy); margin-bottom: 0.5rem; font-size: 1.25rem; }
+.no-results h3 { font-family: var(--font-display); color: var(--primary); margin-bottom: 0.5rem; font-size: 1.25rem; }
 .no-results p { color: var(--gray-600); }
 
 /* ============================================
@@ -464,7 +464,7 @@
   font-family: var(--font-display);
   font-size: 1.65rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin-bottom: 0.75rem;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -546,7 +546,7 @@
   z-index: 10;
   transition: background 0.18s, color 0.18s;
 }
-.app-modal-close:hover { background: var(--gray-200); color: var(--navy); }
+.app-modal-close:hover { background: var(--gray-200); color: var(--primary); }
 .modal-header {
   padding: 2rem 2.5rem 1rem;
   text-align: center;
@@ -554,7 +554,7 @@
 .modal-header h2 {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  color: var(--navy);
+  color: var(--primary);
   font-weight: 700;
 }
 .modal-body {
@@ -564,7 +564,7 @@
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--primary);
   margin-top: 1.5rem;
   margin-bottom: 0.75rem;
 }
@@ -578,7 +578,7 @@
 }
 .modal-body li { margin-bottom: 0.5rem; }
 .modal-body p { color: var(--gray-600); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1rem; }
-.modal-body strong { color: var(--navy); }
+.modal-body strong { color: var(--primary); }
 
 
 /* ============================================
@@ -608,7 +608,7 @@ html { scroll-padding-top: 90px; }
 .topic-chips { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.6rem; max-width: 640px; margin: 0 auto; }
 .topic-chips .chips-label { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gray-400); margin-right: 0.35rem; }
 .topic-chip {
-  font-family: var(--font-body); font-size: 0.82rem; font-weight: 500; color: var(--navy);
+  font-family: var(--font-body); font-size: 0.82rem; font-weight: 500; color: var(--primary);
   background: var(--white); border: 1px solid var(--rule); border-radius: 2rem; padding: 0.45rem 1rem; cursor: pointer;
   transition: background 0.18s, border-color 0.18s, transform 0.18s;
 }
@@ -625,21 +625,21 @@ html { scroll-padding-top: 90px; }
 .faq-cat::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
 .faq-heading { margin: 0; font: inherit; }
 button.faq-question {
-  width: 100%; background: none; border: none; text-align: left; color: var(--navy);
+  width: 100%; background: none; border: none; text-align: left; color: var(--primary);
 }
-button.faq-question:hover .faq-question-text { color: var(--blue); }
+button.faq-question:hover .faq-question-text { color: var(--link); }
 .faq-item { box-shadow: var(--shadow-sm); scroll-margin-top: 90px; }
 .faq-item.active { border-color: var(--gray-200); box-shadow: var(--shadow-card); }
-.faq-answer a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+.faq-answer a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
 .search-results-display { margin-top: 0; box-shadow: var(--shadow-card); }
 .results-summary { font-size: 0.85rem; color: var(--gray-600); margin: -0.75rem 0 1rem; }
 .result-item button.result-link {
   background: none; border: none; padding: 0; cursor: pointer; text-align: left;
-  font-family: var(--font-body); font-size: 1.1rem; font-weight: 600; color: var(--blue); margin-bottom: 0.5rem; display: block;
+  font-family: var(--font-body); font-size: 1.1rem; font-weight: 600; color: var(--link); margin-bottom: 0.5rem; display: block;
 }
 .result-item button.result-link:hover { text-decoration: underline; }
 .result-kind { display: inline-block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gray-400); margin-bottom: 0.25rem; }
-.help-cta { background: var(--navy-mid); padding: 5rem 2rem; text-align: center; }
+.help-cta { background: var(--primary-mid); padding: 5rem 2rem; text-align: center; }
 .help-cta h2 { font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 700; color: var(--white); line-height: 1.15; letter-spacing: -0.025em; margin-bottom: 0.9rem; }
 .help-cta p { color: rgba(255,255,255,0.65); font-weight: 300; line-height: 1.75; max-width: 52ch; margin: 0 auto 2rem; }
 .help-cta-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
@@ -801,7 +801,7 @@ button.faq-question:hover .faq-question-text { color: var(--blue); }
         <p id="resultsSummary" class="results-summary" role="status" aria-live="polite"></p>
         <div id="resultsContainer"></div>
         <div id="noResultsMessage"></div>
-        <button id="backToHelpCenter" class="btn-primary" style="margin-top: 2rem; background: var(--navy);">
+        <button id="backToHelpCenter" class="btn-primary" style="margin-top: 2rem; background: var(--primary);">
           <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Help Center
         </button>
       </div>
@@ -866,7 +866,7 @@ button.faq-question:hover .faq-question-text { color: var(--blue); }
       <div class="content-inner">
         <div class="section-intro reveal">
           <div class="section-rule">
-            <div class="section-rule-pin" style="color:var(--blue)">
+            <div class="section-rule-pin" style="color:var(--link)">
               <i class="fas fa-map-pin" aria-hidden="true"></i>
               Common Questions
             </div>
@@ -1367,7 +1367,7 @@ document.addEventListener('DOMContentLoaded', function () {
         '<i class="fas fa-search" aria-hidden="true"></i>' +
         '<h3>No results found</h3>' +
         '<p>We couldn’t find anything matching “' + esc(raw.trim()) + '”.</p>' +
-        '<p>Try different keywords, or <a href="/contact.html" style="color: var(--blue); text-decoration: underline;">contact us</a> for help.</p>' +
+        '<p>Try different keywords, or <a href="/contact.html" style="color: var(--link); text-decoration: underline;">contact us</a> for help.</p>' +
         '</div>';
     }
     el.results.scrollIntoView({ behavior: 'smooth', block: 'start' });
