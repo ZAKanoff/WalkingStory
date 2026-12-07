@@ -548,7 +548,7 @@ a {
   color: rgba(255,255,255,0.5);
   margin-bottom: 1.75rem;
   padding: 0.45rem 1rem;
-  border: 1px solid rgba(255,255,255,0.12);
+  border: 1px solid var(--rule-light);
   border-radius: 2rem;
   backdrop-filter: blur(4px);
 }
@@ -639,7 +639,7 @@ a {
 }
 
 .hero-source:hover {
-  background: rgba(255,255,255,0.12);
+  background: var(--rule-light);
   color: rgba(255,255,255,0.6);
   border-color: rgba(255,255,255,0.15);
 }
@@ -689,7 +689,7 @@ a {
   color: rgba(255,255,255,0.5);
   margin-bottom: 1.5rem;
   padding: 0.45rem 1rem;
-  border: 1px solid rgba(255,255,255,0.12);
+  border: 1px solid var(--rule-light);
   border-radius: 2rem;
   backdrop-filter: blur(4px);
 }

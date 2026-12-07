@@ -29,7 +29,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   min-height: 100vh;
-  color: #1a1917;
+  color: var(--gray-800);
   font-family: var(--sans);
   background: #fff;
 }
@@ -152,7 +152,7 @@ a { color: inherit; text-decoration: none; }
 .auth-card > div > p { margin: 0 0 1.4rem; color: var(--gray-600); font-size: 0.9rem; line-height: 1.65; text-align: center; }
 .tabs { display: flex; gap: 0.3rem; padding: 0.3rem; margin-bottom: 1.25rem; border-radius: 8px; background: var(--parchment); }
 .tab { flex: 1; padding: 0.65rem; border: 0; border-radius: 6px; background: transparent; color: var(--gray-600); font-size: 0.86rem; font-weight: 600; }
-.tab[aria-selected="true"] { background: #fff; color: var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.tab[aria-selected="true"] { background: #fff; color: var(--primary); box-shadow: 0 2px 8px var(--rule); }
 .field label { display: block; margin-bottom: 0.4rem; color: var(--primary); font-size: 0.78rem; font-weight: 600; }
 .field input[type="text"], .field input[type="email"], .field input[type="password"] {
   width: 100%; margin-bottom: 0.9rem; padding: 0.8rem 0.85rem; border: 1px solid #d6d3cc; border-radius: 6px; background: #fff; color: var(--primary);
@@ -201,7 +201,7 @@ a { color: inherit; text-decoration: none; }
   backdrop-filter: blur(4px);
 }
 .hero-source:hover {
-  background: rgba(255,255,255,0.12);
+  background: var(--rule-light);
   color: rgba(255,255,255,0.6);
   border-color: rgba(255,255,255,0.15);
 }
@@ -260,7 +260,7 @@ a { color: inherit; text-decoration: none; }
   background: none;
   border: none;
   cursor: pointer;
-  color: #9e9a93;
+  color: var(--gray-400);
   font-size: 0.9rem;
   padding: 4px;
   display: flex;
@@ -271,7 +271,7 @@ a { color: inherit; text-decoration: none; }
   width: 30px;
   height: 30px;
 }
-.source-modal-close:hover { color: #1a1917; background: var(--parchment); }
+.source-modal-close:hover { color: var(--gray-800); background: var(--parchment); }
 
 .source-modal-body {
   padding: 1.5rem;
@@ -287,7 +287,7 @@ a { color: inherit; text-decoration: none; }
   text-underline-offset: 2px;
   transition: color 0.18s;
 }
-.source-modal-body a:hover { color: #1565c0; }
+.source-modal-body a:hover { color: var(--link-mid); }
 body:has(.source-modal-overlay.active) { overflow: hidden; }
 .verify-panel h2 { margin-bottom: 0.75rem; }
 .verify-panel strong { overflow-wrap: anywhere; }
